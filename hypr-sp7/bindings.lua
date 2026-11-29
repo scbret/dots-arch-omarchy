@@ -32,3 +32,9 @@ hl.unbind("SUPER + SHIFT + ALT + E")
 o.bind("SUPER + SHIFT + ALT + E", "exec", "thunderbird -compose")
 hl.unbind("SUPER + SHIFT + E")
 o.bind("SUPER + SHIFT + E", "exec", "thunderbird")
+
+-- Alt+Space belongs to omacast (default Toggle dictation is unbound)
+hl.unbind("ALT + SPACE")
+
+-- Super+Ctrl+Space belongs to omacast emoji (default Background switcher is unbound)
+hl.unbind("SUPER + CTRL + SPACE")

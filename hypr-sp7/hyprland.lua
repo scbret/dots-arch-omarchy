@@ -55,3 +55,6 @@ if not _G._steve_app_workspace_hook then
     }))
   end)
 end
+
+-- omacast launcher bindings
+require("hypr.omacast")
