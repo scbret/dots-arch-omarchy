@@ -33,3 +33,7 @@ hl.unbind("SUPER + SHIFT + ALT + E")
 o.bind("SUPER + SHIFT + ALT + E", "exec", "thunderbird -compose")
 hl.unbind("SUPER + SHIFT + E")
 o.bind("SUPER + SHIFT + E", "exec", "thunderbird")
+
+
+-- Omacast: free Alt+Space (was: Toggle dictation). Push-to-talk on Right Alt remains.
+hl.unbind("ALT + SPACE")

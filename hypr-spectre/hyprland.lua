@@ -55,3 +55,5 @@ if not _G._steve_app_workspace_hook then
     }))
   end)
 end
+
+require("hypr.omacast")
